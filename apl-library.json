@@ -1,0 +1,20 @@
+{
+  "name": "azdev",
+  "package": "azdev",
+  "version": "1.0.0",
+  "title": "مكتبة azdev للغة APL",
+  "description": "مكتبة azdev للغة APL. كلمات عربية للغة APL تلف حزمة azdev.",
+  "entry": "azdev_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "azdev"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "azdev"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-azdev"
+}
